@@ -7,7 +7,6 @@
 5. Create .env in /pacs2go/frontend with `SECRET_KEY` (random hex string of 64 characters)
 6. Command line: `cd pacs2go`
 7. Command line: `sudo docker-compose up`
-   - Depending on your IDE, make sure to allow port 5000(webapp), 8888(xnat web) and 5050(pgadmin)
 
 
 
